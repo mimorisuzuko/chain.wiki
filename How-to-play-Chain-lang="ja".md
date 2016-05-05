@@ -1,4 +1,4 @@
-[こちら](http://mimorisuzuko.github.io/chain/play/)でChainを体験することができます．
+[こちら](http://mimorisuzuko.github.io/chain/play/)でChainを体験することができます．English page is [here]().
 
 下部に**Chain**，**HTML**，そして**Window**の3つのボタンが存在します．
 
@@ -8,21 +8,21 @@
 
 ## Add Block
 
-右クリックでメニューを開き，メニューからBlockを選択することでユーザはBlockを追加することができます．また，関数名などの設定が必要な場合には，入力後，Blockを追加できます．
+右クリックで開いたメニューからBlockを追加することができます．関数名などの設定が必要な場合には，設定した後，Blockを追加できます．
 
 ![00](00.gif)
 
 ## Link/Unlink Pin
 
-PinからPinにマウスドラッグすることでPin同士を繋ぐことができます．1つの入力Pinに対し，複数の出力Pinを繋ぐことができます．また，出力Pinからマウスドラッグし，途中でマウスアップすることでLinkを解除できます．
+PinからPinにマウスドラッグすることでPin同士を繋ぐことができます（Link）．1つの入力Pinに対し，複数の出力Pinが繋げます．また，出力Pinからマウスドラッグし，途中でマウスアップすることでLinkを解除できます．
 
 ![01](01.gif)
 
 ## Block & Pin
 
-それぞれの**Block**とそれに付随する**Pin**について説明します．Blockが持つPinが1つでもLinkされていなければ，そのBlockは実行されません．
+それぞれの**Block**と**Pin**について説明します．Blockが持つPinが1つでもLinkされていなければ，そのBlockは実行されません．
 
-また，関数名などを変更したい場合にはBlock内で右クリックすることで変更することができます．
+関数名などを変更したい場合にはBlock内で右クリックすることで変更することができます．
 
 ![09](09.gif)
 
@@ -32,7 +32,7 @@ PinからPinにマウスドラッグすることでPin同士を繋ぐことが�
 
 ### Function Block
 
-使いたい関数名の設定が必要です．上部の+/-でParam Pinを増減させることができます．
+設定した名前の関数を実行します．上部の+/-では引数の増減ができます．
 
 #### Left Pin
 
@@ -48,7 +48,7 @@ PinからPinにマウスドラッグすることでPin同士を繋ぐことが�
 
 ### Value Block
 
-使いたい値の設定が必要です．
+設定した値を使うことができます．
 
 ### Right Pin
 
@@ -59,11 +59,11 @@ PinからPinにマウスドラッグすることでPin同士を繋ぐことが�
 
 ### Property Block
 
-使いたいプロパティの設定が必要です．
+設定したプロパティを使うことができます．
 
 ### Left Pin
 
-* Self Pin: thisを入力
+* Self Pin: thisを**入力**
 
 ### Right Pin
 
@@ -74,7 +74,7 @@ PinからPinにマウスドラッグすることでPin同士を繋ぐことが�
 
 ### Operator Block
 
-使いたい演算子の設定が必要です．
+設定した演算子を使うことができます．
 
 #### Left Pin
 
@@ -89,17 +89,17 @@ PinからPinにマウスドラッグすることでPin同士を繋ぐことが�
  
 ### If Block
 
-if文もしくは三項演算子として動きます．
+if文もしくは三項演算子として働きます．
 
 #### Left Pin
 
 * Condition Pin: ifの条件を**入力**
-* True Expression Pin: trueの場合に実行する式/値を**入力**
-* False Expression Pin: falseの場合に実行する式/値を**入力**
+* Param Pin: trueの場合に実行する式/値を**入力**
+* Param Pin: falseの場合に実行する式/値を**入力**
 
 #### Right Pin
 
-* Result Pin: if文の評価結果を**出力**
+* Result Pin: 評価結果を**出力**
 	* ``${Condition Pin} ? ${True Expression Pin}: ${False Expression Pin}`
 
 #### Right Pin
@@ -113,12 +113,12 @@ if文もしくは三項演算子として動きます．
 #### Left Pin
 
 * Times Pin: 繰り返す回数を**入力**
-* Expression Pin: 実行する式/値を**入力**
+* Param Pin: 実行する式/値を**入力**
 * Counter Pin: 今の回数を**出力**
 
 #### Right Pin
 
-* Result Pin: Repeatの評価結果を**出力**
+* Result Pin: 評価結果を**出力**
 	* `for(let counter = 0; counter < ${Times Pin}; i += 1) ${Expression Pin}`
 
 ![07](07.png)
@@ -129,6 +129,6 @@ HTML内で実行された値を表示できます．
 
 #### Left Pin
 
-* Param Pin: 表示したい式/値
+* Param Pin: 表示したい式/値を**入力**
 
 ![08](08.png)
