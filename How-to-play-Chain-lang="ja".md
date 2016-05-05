@@ -1,4 +1,4 @@
-[こちら](http://mimorisuzuko.github.io/chain/play/)でChainを体験することができます．English page is [here]().
+[こちら](http://mimorisuzuko.github.io/chain/play/)でChainを体験することができます．English page is [here](https://github.com/mimorisuzuko/chain/wiki/How-to-play-Chain-lang=%22en%22).
 
 下部に**Chain**，**HTML**，そして**Window**の3つのボタンが存在します．
 
